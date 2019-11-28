@@ -1,4 +1,9 @@
-Welcome to the psr2r-sniffer wiki!
+## PHP version map
+
+| CS Sniffer version | branch | PHP min |
+| --- | --- | --- |
+|0.x | master | PHP 5.6 |
+|1.x (planned) | develop | PHP 7.2 |
 
 ## TODOS
 
