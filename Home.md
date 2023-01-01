@@ -2,8 +2,8 @@
 
 | CS Sniffer version | branch | PHP min |
 | --- | --- | --- |
-| 0.x | php5 | PHP 5.6 |
-| 1.x | master | PHP 7.2 |
+| 1.x | master | PHP 7.3 |
+| 2.x | next | PHP 8.1 |
 
 ## TODOS
 
