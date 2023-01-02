@@ -11,8 +11,6 @@
 * `empty($var) === true` => `empty($var)`
 * `isset($var) === false` => `!isset($var)`
 
-* Add trailing comma in array list
-
 * list(, , , , $x) - 1 space for empty list element
 
 * Always operator at beginning of line:
